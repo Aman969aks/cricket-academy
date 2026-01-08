@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Champions Cricket Academy - Admission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="form-header">
+            <h1>Champions Cricket Academy</h1>
+            <p>Admission & Registration Form</p>
+        </header>
+
+        <form action="#" method="POST" class="signup-form">
+            
+            <fieldset>
+                <legend>Player Information</legend>
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g. Rahul Sharma" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" name="gender">
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Cricketing Profile</legend>
+                <div class="form-group">
+                    <label>Primary Role</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="role" value="batsman" checked> Batsman</label>
+                        <label><input type="radio" name="role" value="bowler"> Bowler</label>
+                        <label><input type="radio" name="role" value="allrounder"> All-Rounder</label>
+                        <label><input type="radio" name="role" value="wicketkeeper"> Wicket Keeper</label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="batting-style">Batting Style</label>
+                    <select id="batting-style" name="batting_style">
+                        <option value="right">Right Handed</option>
+                        <option value="left">Left Handed</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact Details</legend>
+                <div class="form-group">
+                    <label for="parent-name">Parent/Guardian Name</label>
+                    <input type="text" id="parent-name" name="parent_name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Residential Address</label>
+                    <textarea id="address" name="address" rows="3"></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+    </div>
+
+</body>
+</html>
